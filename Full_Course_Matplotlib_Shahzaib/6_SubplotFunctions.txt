@@ -1,0 +1,14 @@
+plt.subplot() ---- grid layout/ quick creation
+
+sharex=True ------ Shared X-Axis
+sharey=True ------ Shared Y-Axis
+
+fig.subplots_adjust() ----manual adjustment/ spacing control
+
+ax.text(), ax.annotate() ---- text addition/annotation insertion
+
+plt.tight_layout() ---- automatic adjustment/overlap fix
+
+plt.subplots() ----object-oriented preffered methods
+
+ax.set_title(), fig_subtitle() ----subplot titles/ fig titles

@@ -1,0 +1,17 @@
+plt.plot() -------- Plotting
+
+plt.xlabel() ------ Labels
+plt.ylabel() ------ Labels
+
+plt.grid() -------- Grid
+
+plt.title() ------- title
+plt.legend() ------ Legend
+
+plt.xticks() ------ Axis ticks
+plt.yticks() ------ Axis ticks
+
+plt.xlim() -------- Axis Limits
+plt.ylim() -------- Axis Limits
+
+plt.show() -------- Display

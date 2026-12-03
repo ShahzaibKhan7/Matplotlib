@@ -1,0 +1,23 @@
+1- Load the data            ----- Read the CVS file using Pandas
+
+2- Clean the data           ----- Handling missing values, remove duplicates, fix columns if needed 
+
+3- Understand the data      ----- Use head(), info(), descirbe(), to explore the data
+
+4- Identify Qs to answer    ----- What do we want to know? (E.g. Movie vs TV shows, content rating etc.)
+
+5- Visualise the data (EDA) ----- Use Matplotlib to draw charts and anser these questions visually
+
+6- Save the plots           ----- Use plt.save() for your reports
+
+
+----------------------------------------------------------------------------
+How many Movies vs TV Shows?                              Bar Chart    plt.bar()
+What is the percentage of each content                    Pie chart plt.pie()
+How has teh number of releases changed over the years?    Line Plot   plt.plot()
+What is the distribution of movie durations?              Histogram plt.hist()
+Relationship between release year and number of shows?    Scatter plot(optional)    plt.scatter()
+Top 10 countries with the highest number of shows?        Bar CHart (Horizontal)    plt.barh()
+Compare multiple plots together (e.g., Movies vs TV Shows by Year)                                                     Subplots     plt.subplot()/ plt.subplot()
+Save final charts                                         Saving Figures    plt.savefig()
+
